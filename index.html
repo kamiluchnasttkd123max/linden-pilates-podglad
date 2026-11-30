@@ -133,7 +133,9 @@ footer .brand .lg{height:70px}
 .team .creds li{padding:13px 0;border-top:1px solid var(--line);font-size:16px;color:var(--ink-soft)}
 .team .creds b{display:block;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:3px}
 .team .btn{margin-top:34px}
-@media (max-width:1020px){.team .grid{grid-template-columns:1fr;gap:50px}.team .arch{max-width:460px}}
+.team .grid.rev{margin-top:130px;grid-template-columns:1.1fr 1fr}
+.team .grid.rev .arch{order:2}
+@media (max-width:1020px){.team .grid,.team .grid.rev{grid-template-columns:1fr;gap:50px}.team .arch{max-width:460px}.team .grid.rev{margin-top:90px}.team .grid.rev .arch{order:0}}
 @media (max-width:560px){.team .creds{grid-template-columns:1fr}}
 
 /* studio gallery */
@@ -306,7 +308,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
     <nav aria-label="Menu główne">
       <ul id="menu">
         <li><a href="#studio">Studio</a></li>
-        <li><a href="#instruktorka">Instruktorka</a></li>
+        <li><a href="#instruktorka">Instruktorki</a></li>
         <li><a href="#zajecia">Zajęcia</a></li>
         <li><a href="#pierwsza-wizyta">Pierwsza wizyta</a></li>
         <li><a href="#cennik">Cennik</a></li>
@@ -390,12 +392,28 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <div class="eyebrow">Instruktorka</div>
       <h2 class="name">Iga Chojnacka</h2>
       <div class="role">Instruktorka pilatesu na reformerach · STOTT PILATES®</div>
-      <p class="lead">Na zajęciach w Linden pracujesz pod okiem jednej, stałej instruktorki. Zna Twoje ciało, pamięta, nad czym pracujesz, i dobiera ćwiczenia do Twojego dnia.</p>
+      <p class="lead">Każdą grupę w Linden prowadzi stała instruktorka. Zna Twoje ciało, pamięta, nad czym pracujesz, i dobiera ćwiczenia do Twojego dnia.</p>
       <blockquote>Pilates to nie wyścig. Liczy się spokojny oddech, dobre ustawienie i ruch, po którym czujesz się lżej.</blockquote>
       <ul class="creds">
-        <li><b>Prowadzi</b>Pierwsze wizyty, grupy, duety i treningi&nbsp;1:1</li>
+        <li><b>Prowadzi</b>Grupy we wtorki, czwartki, piątki i soboty, a także pierwsze wizyty, duety i treningi&nbsp;1:1</li>
         <li><b>Metoda</b>Pilates współczesny: spokojnie i uważnie, technika przed tempem</li>
         <li><b>Szkolenie</b>Ukończony kurs STOTT PILATES® Reformer</li>
+        <li><b>Dla kogo</b>Od zupełnie początkujących po zaawansowane</li>
+      </ul>
+      <a href="#kontakt" class="btn btn-primary">Zapisz się na listę</a>
+    </div>
+  </div>
+  <div class="wrap grid rev">
+    <div class="arch rv"><img src="img/instruktorka-patrycja.jpg" alt="Patrycja Proskura, instruktorka Linden Pilates, stoi w jasnej sali obok reformera" loading="lazy" style="object-position:50% 12%"></div>
+    <div class="rv">
+      <div class="eyebrow">Instruktorka</div>
+      <h2 class="name">Patrycja Proskura</h2>
+      <div class="role">Instruktorka pilatesu na reformerach · Pilates Therapy</div>
+      <p class="lead">Od trzech lat prowadzi zajęcia na reformerach. Dużo uwagi poświęca ustawieniu ciała i oddechowi, więc dobrze odnajdziesz się u niej również po dłuższej przerwie od ruchu.</p>
+      <ul class="creds">
+        <li><b>Prowadzi</b>Grupy w poniedziałki i środy wieczorem</li>
+        <li><b>Doświadczenie</b>3 lata prowadzenia zajęć na reformerach</li>
+        <li><b>Szkolenia</b>My Pilates Methods (Marta Wawszczyk) oraz Open Mind: Pilates Therapy</li>
         <li><b>Dla kogo</b>Od zupełnie początkujących po zaawansowane</li>
       </ul>
       <a href="#kontakt" class="btn btn-primary">Zapisz się na listę</a>
@@ -530,7 +548,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
 <footer>
   <div class="wrap">
     <span class="brand"><img class="lg" src="img/linden-pilates_poziome_zloty.svg" alt="Linden Pilates"></span>
-    <nav><a href="#studio">Studio</a><a href="#instruktorka">Instruktorka</a><a href="#zajecia">Zajęcia</a><a href="#cennik">Cennik</a><a href="#grafik">Grafik</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a><a href="https://www.instagram.com/linden.pilates/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596753717425" target="_blank" rel="noopener">Facebook</a></nav>
+    <nav><a href="#studio">Studio</a><a href="#instruktorka">Instruktorki</a><a href="#zajecia">Zajęcia</a><a href="#cennik">Cennik</a><a href="#grafik">Grafik</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a><a href="https://www.instagram.com/linden.pilates/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596753717425" target="_blank" rel="noopener">Facebook</a></nav>
     <div>© <span id="y">2026</span> Linden Pilates · Wrocław, Lipa Piotrowska</div>
   </div>
 </footer>
