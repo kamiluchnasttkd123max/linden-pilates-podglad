@@ -304,6 +304,90 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
   form{padding:26px 22px}
   .brand .mk{width:42px}.brand .wm b{font-size:21px}
 }
+
+/* zaufanie */
+.vis-note{font-size:14px;color:var(--muted);margin:14px 0 0;font-style:italic}
+.trust-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;margin-top:50px;align-items:start}
+.coach{display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:start}
+.coach-ph{aspect-ratio:3/4;border-radius:999px 999px 14px 14px;background:var(--sage-soft);display:grid;place-items:center;font-size:13px;color:var(--muted)}
+.coach h3{margin-bottom:4px}
+.coach-role{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:12px}
+.coach p:last-child{color:var(--ink-soft);font-size:16px}
+.trust-list{list-style:none;margin:0;padding:0}
+.trust-list li{padding:16px 0 16px 34px;border-top:1px solid var(--line);position:relative;font-size:17px;color:var(--ink-soft)}
+.trust-list li:last-child{border-bottom:1px solid var(--line)}
+.trust-list li::before{content:"";position:absolute;left:4px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--brass)}
+.trust-list b{color:var(--ink);font-weight:600}
+footer small{opacity:.75}
+@media (max-width:1020px){.trust-grid{grid-template-columns:1fr;gap:36px}}
+@media (max-width:560px){.coach{grid-template-columns:110px 1fr;gap:18px}}
+
+/* ===== telefon: poprawki ===== */
+.swipe-hint,.mbar{display:none}
+.price-rows b{white-space:nowrap}
+@media (hover:none){.card:hover{transform:none}.gallery figure:hover img{transform:none}}
+@media (max-width:860px){
+  html{scroll-padding-top:72px}
+  .nav .wrap{height:72px}
+  .nav ul{inset:72px 0 0 0;height:calc(100svh - 72px);overflow-y:auto;padding:8px 24px 40px}
+  .nav ul a{font-size:15px;padding:18px 0}
+  .nav ul a.btn,.nav.solid ul a.btn,.nav.open ul a.btn{color:var(--cream)!important;background:var(--ink);border-bottom:0;padding:18px 22px 16px;margin-top:24px}
+  body.menu-open{overflow:hidden}
+  section{padding:64px 0}
+  h2{font-size:clamp(32px,8.6vw,44px)}
+  .lead{font-size:18px}
+  .hero{padding:110px 0 calc(40px + env(safe-area-inset-bottom))}
+  .hero .ctas{margin-top:24px}
+  .hero .facts{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-between;gap:18px 12px;margin-top:34px;padding-top:20px}
+  .hero .facts span{font-size:11px;letter-spacing:.1em;display:block;line-height:1.35}
+  /* galeria jako przewijany pasek */
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -24px;padding:0 24px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery figure{flex:0 0 82%;height:min(110vw,420px);scroll-snap-align:center}
+  .swipe-hint{display:block;margin:12px 0 0;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  .features{margin-top:44px;gap:26px}
+  .studio-head{gap:16px;margin-bottom:32px}
+  .cards{margin-top:36px}
+  .card{padding:26px 22px}
+  .visit{gap:36px}
+  .visit .photo{aspect-ratio:4/3}
+  .steps{margin-top:44px}
+  /* grafik jako karty dni */
+  .schedule{overflow:visible}
+  .schedule table{min-width:0;margin-top:28px}
+  .schedule thead{display:none}
+  .schedule table,.schedule tbody,.schedule tr,.schedule td{display:block}
+  .schedule tr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px 8px;margin-bottom:12px}
+  .schedule td{border:0;padding:6px 0;display:flex;gap:12px;align-items:baseline}
+  .schedule td.day{font-size:22px;padding:0 0 6px}
+  .schedule td[data-label]::before{content:attr(data-label);flex:0 0 92px;font:600 11px/1.8 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .schedule td>span{flex-wrap:wrap}
+  .schedule td.empty{display:none}
+  .schedule td.who{flex-wrap:nowrap}
+  .schedule td{flex-wrap:wrap;row-gap:0}.schedule td[data-label]::before{flex-basis:92px}.slot{font-size:15px;padding:7px 12px 5px;white-space:nowrap}
+  .legend{flex-direction:column;gap:10px}
+  /* cennik */
+  .price-grid{margin-top:36px;gap:22px}
+  .price{padding:30px 24px}
+  .price-rows{padding:4px 20px}
+  .price-rows div{align-items:center;font-size:16px}
+  .meaning{grid-template-columns:38px 1fr;gap:14px}
+  .manifest .mk{width:72px}
+  .faq .grid{gap:28px}
+  summary{font-size:19px;padding:18px 0}
+  details p{padding-right:0}
+  .contact .grid{gap:40px}
+  .map{margin-top:60px;height:300px}
+  footer{padding:40px 0 calc(110px + env(safe-area-inset-bottom))}
+  footer nav a{padding:8px 0}
+  /* pasek akcji na dole ekranu */
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.96);backdrop-filter:blur(10px);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .3s}
+  .mbar.show{transform:none}
+  body.menu-open .mbar{transform:translateY(110%)}
+  .mbar-call{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:0 0 auto;min-height:48px;padding:0 18px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font:600 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+  .mbar-cta{flex:1;justify-content:center;min-height:48px;padding:0 14px;font-size:12px;letter-spacing:.08em;white-space:nowrap}
+}
+@media (max-width:380px){.mbar-call{padding:0 14px}.mbar-call svg{display:none}.hero .facts b{font-size:24px}}
 </style>
 </head>
 <body>
@@ -381,6 +465,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <figure class="g4 rv"><img src="img/sala-polki.jpg" alt="Podświetlana nisza z piłkami, ciężarkami i kołami do pilatesu" loading="lazy"><figcaption>Wszystko pod ręką</figcaption></figure>
       <figure class="g5 rv"><img src="img/sala-swiatlo.jpg" alt="Złoty żyrandol z trzech okręgów i ciepłe światło w sali" loading="lazy"><figcaption>Ciepłe światło</figcaption></figure>
     </div>
+    <p class="swipe-hint" aria-hidden="true">Przesuń, aby zobaczyć więcej zdjęć →</p>
     <div class="features">
       <div class="feature rv"><div class="ico">5</div><h3>Małe grupy</h3><p>Najwyżej pięć osób na zajęciach, więc każdy ruch jest pod okiem instruktorki.</p></div>
       <div class="feature rv"><div class="ico">◐</div><h3>Własne lustro</h3><p>Za każdym reformerem wisi wysokie lustro. Widzisz swoją sylwetkę i od razu poprawiasz ustawienie.</p></div>
@@ -441,6 +526,22 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
   </div>
 </section>
 
+<!-- ZAUFANIE -->
+<section class="trust" id="o-studiu">
+  <div class="wrap">
+    <div class="rv"><div class="eyebrow">Bezpieczeństwo i jakość</div><h2>Ćwiczysz pod okiem specjalisty</h2>
+    <p class="lead">Reformer daje świetne efekty, kiedy ćwiczenia są dobrze dobrane. Dlatego stawiamy na doświadczone instruktorki i małe grupy.</p></div>
+    <div class="trust-grid" style="grid-template-columns:1fr">
+      <ul class="trust-list rv">
+        <li><b>Rozmowa przed startem.</b> Na pierwszej wizycie pytamy o zdrowie, przeciwwskazania i cel, zanim wejdziesz na reformer.</li>
+        <li><b>Najwyżej 5 osób.</b> Instruktorka widzi każdą osobę i na bieżąco koryguje ustawienie.</li>
+        <li><b>Sprawdzony sprzęt.</b> Sprężyny, paski i liny reformerów regularnie kontrolujemy.</li>
+        <li><b>Czysto po każdych zajęciach.</b> Reformery i przybory dezynfekujemy po każdym treningu.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- FIRST VISIT -->
 <section id="pierwsza-wizyta">
   <div class="wrap">
@@ -448,7 +549,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <div class="rv">
         <div class="eyebrow">Pierwsza wizyta</div>
         <h2>Nie musisz znać pilatesu, żeby zacząć</h2>
-        <p class="lead">Większość osób przychodzi do nas bez doświadczenia. Pokażemy Ci wszystko krok po kroku.</p>
+        <p class="lead">Zaczniemy od podstaw i pokażemy Ci wszystko krok po kroku. Przed pierwszymi zajęciami krótko porozmawiamy o Twoim zdrowiu i celu.</p>
         <ul class="checklist">
           <li>Wygodny, przylegający strój sportowy</li>
           <li>Skarpetki antypoślizgowe (można kupić na miejscu)</li>
@@ -462,7 +563,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
     <div class="steps">
       <div class="step rv"><h3>Zapisz się</h3><p>Dopisz się do listy, a przed otwarciem dobierzemy termin Twojej pierwszej wizyty.</p></div>
       <div class="step rv"><h3>Poznaj reformer</h3><p>Na spokojnym wprowadzeniu nauczysz się podstaw i powiesz nam o swoim celu.</p></div>
-      <div class="step rv"><h3>Ćwicz regularnie</h3><p>Wybierz karnet i zajęcia, a efekty zobaczysz po kilku tygodniach treningu 2 razy w tygodniu.</p></div>
+      <div class="step rv"><h3>Ćwicz regularnie</h3><p>Wybierz karnet i stałe godziny. Najlepiej działa regularność: dwa treningi w tygodniu.</p></div>
     </div>
   </div>
 </section>
@@ -495,12 +596,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
     <table class="rv">
       <thead><tr><th>Dzień</th><th>Godziny</th><th>Prowadzi</th></tr></thead>
       <tbody>
-        <tr><td>Poniedziałek</td><td><span class="slot tbd">8:00 <small>(do ustalenia)</small></span><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga <small>(rano)</small><br>Patrycja <small>(wieczorem)</small></td></tr>
-        <tr><td>Wtorek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
-        <tr><td>Środa</td><td><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Patrycja</td></tr>
-        <tr><td>Czwartek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
-        <tr><td>Piątek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
-        <tr><td>Sobota</td><td><span class="slot">10:00<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
+        <tr><td class="day">Poniedziałek</td><td data-label="Godziny"><span class="slot tbd">8:00 <small>(do ustalenia)</small></span><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Iga <small>(rano)</small><br>Patrycja <small>(wieczorem)</small></span></td></tr>
+        <tr><td class="day">Wtorek</td><td data-label="Godziny"><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Iga</span></td></tr>
+        <tr><td class="day">Środa</td><td data-label="Godziny"><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Patrycja</span></td></tr>
+        <tr><td class="day">Czwartek</td><td data-label="Godziny"><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Iga</span></td></tr>
+        <tr><td class="day">Piątek</td><td data-label="Godziny"><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Iga</span></td></tr>
+        <tr><td class="day">Sobota</td><td data-label="Godziny"><span class="slot">10:00<span class="lbl"> Grupa</span></span></td><td class="who" data-label="Prowadzi"><span>Iga</span></td></tr>
       </tbody>
     </table>
     <div class="legend rv"><span><span class="slot" style="margin:0">Grupa</span> do 5 osób</span><span>Wkrótce: poranki oraz 16:30, 17:30 i 20:30</span><span>Duet i trening 1:1: termin ustalamy indywidualnie</span></div>
@@ -516,7 +617,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <details><summary>Czy muszę mieć doświadczenie?</summary><p>Nie. Zacznij od pierwszej wizyty, na której poznasz reformer i podstawy. Potem dobierzemy grupę na Twoim poziomie.</p></details>
       <details><summary>Czym różni się reformer od pilatesu na macie?</summary><p>Reformer to maszyna z ruchomym wózkiem i sprężynami. Sprężyny dają opór albo wsparcie, więc ten sam ruch można ułatwić lub utrudnić. Dzięki temu trening jest bezpieczny i bardzo dokładny.</p></details>
       <details><summary>Czy mogę ćwiczyć w ciąży albo po kontuzji?</summary><p>Często tak, ale zawsze po konsultacji z lekarzem lub fizjoterapeutą. W takiej sytuacji polecamy treningi indywidualne, dopasowane do Twojego stanu.</p></details>
-      <details><summary>Jak często ćwiczyć?</summary><p>Najlepsze efekty daje regularność: 2 treningi w tygodniu. Już po kilku tygodniach zwykle poprawia się postawa, a plecy przestają boleć.</p></details>
+      <details><summary>Jak często ćwiczyć?</summary><p>Najlepsze efekty daje regularność: 2 treningi w tygodniu. Wiele osób po kilku tygodniach zauważa lepszą postawę i mniejsze napięcie w plecach, ale tempo zmian zależy od punktu startu.</p></details>
       <details><summary>Jak odwołać zajęcia?</summary><p>Odwołaj rezerwację najpóźniej 30 godzin przed zajęciami. Wtedy wejście nie przepada i zostaje na Twoim karnecie.</p></details>
       <details><summary>Czy jest szatnia i prysznic?</summary><p>Tak. Masz do dyspozycji szafki zamykane na klucz, ławkę, lustro i łazienkę z prysznicem.</p></details>
       <details><summary>Czy mogę kupić voucher na prezent?</summary><p>Tak. Vouchery są już dostępne i ważne od dnia otwarcia. Napisz do nas, a przygotujemy e-voucher albo elegancką wersję w kopercie.</p></details>
@@ -548,7 +649,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <label for="f-typ">Rodzaj zajęć</label>
       <select id="f-typ" name="Zajęcia"><option>Lista pierwszych osób</option><option>Pierwsza wizyta</option><option>Reformer w grupie</option><option>Duet</option><option>Trening indywidualny</option><option>Voucher prezentowy</option></select>
       <label for="f-msg">Wiadomość</label><textarea id="f-msg" name="Wiadomość" placeholder="Preferowane dni i godziny, Twój cel, przeciwwskazania…"></textarea>
-      <label class="consent"><input type="checkbox" required> Zgadzam się na kontakt w sprawie zapisu. Dane wykorzystamy wyłącznie do odpowiedzi.</label>
+      <label class="consent"><input type="checkbox" required> Zgadzam się na kontakt w sprawie zapisu. Dane wykorzystamy wyłącznie do odpowiedzi. Administratorem danych jest LINDEN CENTER sp. z o.o. (<a href="polityka-prywatnosci/">polityka prywatności</a>).</label>
       <button class="btn btn-brass" type="submit">Wyślij zgłoszenie</button>
       <p class="form-note">Przycisk otworzy Twoją pocztę z gotową wiadomością. Wolisz krótko? Napisz „LISTA” na <a href="https://www.instagram.com/linden.pilates/" target="_blank" rel="noopener">Instagramie</a>.</p>
     </form>
@@ -556,6 +657,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
   <iframe class="map" title="Mapa: Lipa Piotrowska, Wrocław" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lipa+Piotrowska,+Wroc%C5%82aw&z=15&output=embed"></iframe>
 </section>
 </main>
+
+<div class="mbar" id="mbar">
+  <a href="https://www.instagram.com/linden.pilates/" target="_blank" rel="noopener" class="mbar-call" aria-label="Napisz do nas na Instagramie">Instagram</a>
+  <a href="#kontakt" class="btn btn-brass mbar-cta">Zapisz się na listę</a>
+</div>
 
 <footer>
   <div class="wrap">
@@ -568,11 +674,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
 <script>
 const nav=document.getElementById('nav'),burger=document.getElementById('burger');
 const onScroll=()=>nav.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
-burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
-document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');document.body.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');});
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');document.body.classList.remove('menu-open');burger.setAttribute('aria-expanded',false)}));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.getElementById('y').textContent=new Date().getFullYear();
+const mbar=document.getElementById('mbar'),kontakt=document.getElementById('kontakt');let inContact=false;
+new IntersectionObserver(es=>{inContact=es[0].isIntersecting;upd()},{threshold:0}).observe(kontakt);
+const upd=()=>mbar.classList.toggle('show',scrollY>window.innerHeight*.6&&!inContact);addEventListener('scroll',upd,{passive:true});upd();
 </script>
 </body>
 </html>
