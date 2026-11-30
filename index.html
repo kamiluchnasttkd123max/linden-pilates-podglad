@@ -204,6 +204,7 @@ footer .brand .lg{height:70px}
 .schedule td:first-child{font:400 20px var(--serif);white-space:nowrap}
 .slot{display:inline-block;background:var(--sage-soft);color:var(--sage);border-radius:999px;padding:6px 12px 4px;margin:0 6px 6px 0;font-size:14px;letter-spacing:.04em}
 .slot.b{background:#F1E7D7;color:#7b5d33}
+.schedule td.who{font:400 18px var(--serif);color:var(--ink)}
 .legend{display:flex;gap:18px;margin-top:20px;font-size:14px;color:var(--muted);flex-wrap:wrap}
 
 /* faq */
@@ -278,7 +279,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
   .studio-head{flex-direction:column;align-items:flex-start}
   .steps{grid-template-columns:1fr;gap:34px}
   .schedule{overflow-x:auto}
-  .schedule table{min-width:640px}
+  .schedule table{min-width:0}
+  .schedule td:first-child{font-size:18px}
+  .schedule td.who{font-size:16px}
+  .schedule .slot .lbl{display:none}
+  .schedule .slot{white-space:nowrap}
 }
 @media (max-width:560px){
   .hero::after{background:linear-gradient(180deg,rgba(25,20,16,.6) 0%,rgba(25,20,16,.7) 45%,rgba(25,20,16,.86) 100%)}
@@ -455,20 +460,20 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
 <!-- SCHEDULE -->
 <section class="schedule" id="grafik">
   <div class="wrap">
-    <div class="rv"><div class="eyebrow">Grafik</div><h2>Zajęcia rano i wieczorem</h2>
-    <p class="lead">Tak planujemy grafik od 9 stycznia. Ostateczne godziny potwierdzimy przed otwarciem, a osoby z listy wybiorą je jako pierwsze.</p></div>
+    <div class="rv"><div class="eyebrow">Grafik</div><h2>Startujemy wieczorami</h2>
+    <p class="lead">Od 9 stycznia zapraszamy od poniedziałku do piątku o 18:30 i 19:30, a w sobotę o 10:00. Gdy grupy się zapełnią, dodamy kolejne godziny wieczorem (16:30, 17:30, 20:30) i zajęcia poranne. Osoby z listy wybiorą miejsca jako pierwsze.</p></div>
     <table class="rv">
-      <thead><tr><th>Dzień</th><th>Rano</th><th>Po południu</th><th>Wieczorem</th></tr></thead>
+      <thead><tr><th>Dzień</th><th>Godziny</th><th>Prowadzi</th></tr></thead>
       <tbody>
-        <tr><td>Poniedziałek</td><td><span class="slot">7:00 Grupa</span></td><td><span class="slot b">16:30 Indywidualne</span></td><td><span class="slot">18:00 Grupa</span><span class="slot">19:15 Grupa</span></td></tr>
-        <tr><td>Wtorek</td><td><span class="slot">9:00 Grupa</span></td><td><span class="slot b">15:00 Duet</span></td><td><span class="slot">18:00 Grupa</span><span class="slot">19:15 Grupa</span></td></tr>
-        <tr><td>Środa</td><td><span class="slot">7:00 Grupa</span></td><td><span class="slot b">16:30 Indywidualne</span></td><td><span class="slot">18:00 Grupa</span><span class="slot">19:15 Grupa</span></td></tr>
-        <tr><td>Czwartek</td><td><span class="slot">9:00 Grupa</span></td><td><span class="slot b">15:00 Duet</span></td><td><span class="slot">18:00 Grupa</span><span class="slot">19:15 Grupa</span></td></tr>
-        <tr><td>Piątek</td><td><span class="slot">7:00 Grupa</span></td><td><span class="slot b">16:30 Pierwsza wizyta</span></td><td><span class="slot">18:00 Grupa</span></td></tr>
-        <tr><td>Sobota</td><td><span class="slot">9:00 Grupa</span><span class="slot">10:15 Grupa</span></td><td>–</td><td>–</td></tr>
+        <tr><td>Poniedziałek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Patrycja</td></tr>
+        <tr><td>Wtorek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
+        <tr><td>Środa</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Patrycja</td></tr>
+        <tr><td>Czwartek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
+        <tr><td>Piątek</td><td><span class="slot">18:30<span class="lbl"> Grupa</span></span><span class="slot">19:30<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
+        <tr><td>Sobota</td><td><span class="slot">10:00<span class="lbl"> Grupa</span></span></td><td class="who">Iga</td></tr>
       </tbody>
     </table>
-    <div class="legend rv"><span><span class="slot" style="margin:0">Grupa</span> do 5 osób</span><span><span class="slot b" style="margin:0">Indywidualne / duet</span> po wcześniejszym umówieniu</span></div>
+    <div class="legend rv"><span><span class="slot" style="margin:0">Grupa</span> do 5 osób</span><span>Wkrótce: poranki oraz 16:30, 17:30 i 20:30</span><span>Duet i trening 1:1: termin ustalamy indywidualnie</span></div>
   </div>
 </section>
 
