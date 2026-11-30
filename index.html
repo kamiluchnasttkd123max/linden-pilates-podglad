@@ -182,6 +182,8 @@ footer .brand .lg{height:70px}
 /* pricing */
 .pricing{background:var(--cream)}
 .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.price-grid.four{grid-template-columns:repeat(4,1fr)}
+.price-note b{color:var(--ink);font-weight:600}
 .price{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:34px 30px;position:relative}
 .price.hl{background:var(--ink);color:var(--cream);border-color:var(--ink)}
 .price .badge{position:absolute;top:-12px;left:30px;background:var(--brass);color:#fff;font:600 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:8px 12px 6px;border-radius:999px}
@@ -266,8 +268,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
   .cards{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr 1fr}
   .manifest .grid,.visit,.faq .grid,.contact .grid{grid-template-columns:1fr;gap:50px}
   .arch{max-width:460px}
-  .price-grid{grid-template-columns:1fr}
+  .price-grid,.price-grid.four{grid-template-columns:1fr 1fr}
 }
+@media (max-width:620px){.price-grid,.price-grid.four{grid-template-columns:1fr}}
 @media (max-width:1180px){.nav ul a{font-size:12px;letter-spacing:.12em}}
 @media (max-width:860px){
   .nav ul{position:fixed;inset:84px 0 auto 0;background:var(--paper);flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px 30px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s}
@@ -467,14 +470,19 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
 <!-- PRICING -->
 <section class="pricing" id="cennik">
   <div class="wrap">
-    <div class="rv"><div class="eyebrow">Cennik</div><h2>Ceny poznasz przed otwarciem</h2>
-    <p class="lead">Pełny cennik opublikujemy w grudniu. Osoby z listy poznają go jako pierwsze i jako pierwsze wybiorą godziny zajęć.</p></div>
-    <div class="price-grid">
-      <div class="price rv"><h3>Pierwsza wizyta</h3><div class="amount soon">wkrótce</div><div class="per">jednorazowo, wprowadzenie</div><ul><li>poznanie reformera</li><li>rozmowa o Twoim celu</li><li>dobór zajęć</li></ul></div>
-      <div class="price hl rv"><span class="badge">Dla osób z listy</span><h3>Karnety grupowe</h3><div class="amount soon">wkrótce</div><div class="per">4 lub 8 wejść w miesiącu</div><ul><li>1 lub 2 treningi w tygodniu</li><li>zajęcia grupowe do 5 osób</li><li>pierwszeństwo wyboru godzin</li></ul></div>
-      <div class="price rv"><h3>Duet i 1:1</h3><div class="amount soon">wkrótce</div><div class="per">termin ustalany indywidualnie</div><ul><li>trening we dwoje</li><li>trening indywidualny</li><li>pakiety treningów 1:1</li></ul></div>
+    <div class="rv"><div class="eyebrow">Cennik</div><h2>Karnet i stałe miejsce w grupie</h2>
+    <p class="lead">Wybierasz karnet i swoją godzinę w grafiku, a miejsce na reformerze czeka na Ciebie co tydzień. Im większy karnet, tym taniej wychodzi jedno wejście.</p></div>
+    <div class="price-grid four">
+      <div class="price rv"><h3>Pierwsze wejście</h3><div class="amount">90 <small>zł</small></div><div class="per">jednorazowo</div><ul><li>poznanie reformera</li><li>zajęcia w grupie do 5 osób</li><li>pomożemy dobrać karnet</li></ul></div>
+      <div class="price rv"><h3>Karnet 4 wejścia</h3><div class="amount">400 <small>zł</small></div><div class="per">100 zł za wejście · ważny 5 tygodni</div><ul><li>stałe miejsce w wybranej grupie</li><li>tydzień zapasu na nieobecność</li></ul></div>
+      <div class="price hl rv"><span class="badge">Polecamy</span><h3>Karnet 8 wejść</h3><div class="amount">760 <small>zł</small></div><div class="per">95 zł za wejście · ważny 9 tygodni</div><ul><li>stałe miejsce w wybranej grupie</li><li>tydzień zapasu na nieobecność</li></ul></div>
+      <div class="price rv"><h3>Karnet 16 wejść</h3><div class="amount">1360 <small>zł</small></div><div class="per">85 zł za wejście · ważny 17 tygodni</div><ul><li>stałe miejsce w wybranej grupie</li><li>najniższa cena za wejście</li></ul></div>
     </div>
-    <p class="price-note">Vouchery prezentowe są już dostępne. Napisz do nas, a pomożemy wybrać.</p>
+    <div class="price-rows rv">
+      <div><span>Przedłużenie ważności karnetu o 1 tydzień</span><b>30 zł</b></div>
+      <div><span>Duet i trening 1:1</span><b>wycena indywidualna</b></div>
+    </div>
+    <p class="price-note"><b>Stałe miejsce i odwołania:</b> jesteś przypisana do swojej grupy na cały czas trwania karnetu. Jeśli nie możesz przyjść, odwołaj rezerwację najpóźniej 30 godzin przed zajęciami, a wejście nie przepadnie. Vouchery prezentowe są już dostępne: napisz do nas, a pomożemy wybrać.</p>
   </div>
 </section>
 
@@ -508,7 +516,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--brass-light)}
       <details><summary>Czym różni się reformer od pilatesu na macie?</summary><p>Reformer to maszyna z ruchomym wózkiem i sprężynami. Sprężyny dają opór albo wsparcie, więc ten sam ruch można ułatwić lub utrudnić. Dzięki temu trening jest bezpieczny i bardzo dokładny.</p></details>
       <details><summary>Czy mogę ćwiczyć w ciąży albo po kontuzji?</summary><p>Często tak, ale zawsze po konsultacji z lekarzem lub fizjoterapeutą. W takiej sytuacji polecamy treningi indywidualne, dopasowane do Twojego stanu.</p></details>
       <details><summary>Jak często ćwiczyć?</summary><p>Najlepsze efekty daje regularność: 2 treningi w tygodniu. Już po kilku tygodniach zwykle poprawia się postawa, a plecy przestają boleć.</p></details>
-      <details><summary>Jak odwołać zajęcia?</summary><p>Daj nam znać najpóźniej 12 godzin przed zajęciami. Wtedy wejście wraca na Twój karnet.</p></details>
+      <details><summary>Jak odwołać zajęcia?</summary><p>Odwołaj rezerwację najpóźniej 30 godzin przed zajęciami. Wtedy wejście nie przepada i zostaje na Twoim karnecie.</p></details>
       <details><summary>Czy jest szatnia i prysznic?</summary><p>Tak. Masz do dyspozycji szafki zamykane na klucz, ławkę, lustro i łazienkę z prysznicem.</p></details>
       <details><summary>Czy mogę kupić voucher na prezent?</summary><p>Tak. Vouchery są już dostępne i ważne od dnia otwarcia. Napisz do nas, a przygotujemy e-voucher albo elegancką wersję w kopercie.</p></details>
     </div>
